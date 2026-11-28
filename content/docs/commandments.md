@@ -1,5 +1,5 @@
 ---
-weight: -11
+weight: -10
 bookFlatSection: true
 title: "Заповеди"
 ---

@@ -1,5 +1,5 @@
 ---
-weight: -9
+weight: -21
 bookFlatSection: true
 title: "Краткие правила"
 ---
